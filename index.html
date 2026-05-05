@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/markmap-autoloader"></script>
 </head>
 <body>
   <div class="bg-shapes" aria-hidden="true">
@@ -21,9 +22,10 @@
     <nav class="nav container">
       <a class="logo" href="#top">Douglas Meunier</a>
       <div class="nav-links">
-        <a href="#apropos">A propos</a>
+        <a href="#apropos">À propos</a>
         <a href="#competences">Compétences</a>
         <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -42,24 +44,97 @@
 
   <main>
     <section id="apropos" class="section container reveal">
-      <h2>A propos</h2>
+      <h2>À propos</h2>
       <p>
-        Je suis un profil SOC junior, à l'aise sur la surveillance, la qualification d'alertes et l'investigation initiale avec escalade vers les niveaux supérieurs.
-        Mon objectif est de progresser vers un niveau L2 confirmé en renforçant mes réflexes techniques et ma rigueur opérationnelle.
+        Analyste SOC junior formé sur 10 projets professionnalisants couvrant l'ensemble du cycle de détection et de réponse à incident.
+        De la collecte de logs au déploiement d'automatisations avancées, j'ai progressé du niveau débutant au niveau expert
+        en travaillant sur des environnements variés : secteur bancaire, énergie et distribution.
+      </p>
+      <p>
+        Mon objectif est d'intégrer un SOC en tant qu'analyste L1/L2, avec une capacité à monter rapidement en autonomie
+        grâce à mes compétences en scripting Python, investigation réseau et gestion de crise.
       </p>
     </section>
 
     <section id="competences" class="section container reveal">
       <h2>Compétences</h2>
-      <div class="chips">
-        <span>SIEM (Splunk, Sentinel)</span>
-        <span>EDR / XDR</span>
-        <span>MITRE ATT&CK</span>
-        <span>Threat Hunting</span>
-        <span>Analyse de logs</span>
-        <span>SOAR / Playbooks</span>
-        <span>Windows & Linux</span>
-        <span>Python / PowerShell</span>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>SIEM</h3>
+          <div class="chips">
+            <span>Elastic SIEM</span>
+            <span>Splunk</span>
+            <span>KQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>SIRP & Orchestration</h3>
+          <div class="chips">
+            <span>TheHive</span>
+            <span>Cortex</span>
+            <span>N8N</span>
+            <span>SOAR</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Investigation & OSINT</h3>
+          <div class="chips">
+            <span>Wireshark</span>
+            <span>tcpdump</span>
+            <span>NetworkMiner</span>
+            <span>VirusTotal</span>
+            <span>AbuseIPDB</span>
+            <span>MISP</span>
+            <span>Shodan</span>
+            <span>Maltego</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>EDR & Containment</h3>
+          <div class="chips">
+            <span>CrowdStrike</span>
+            <span>SentinelOne</span>
+            <span>Isolation endpoints</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Frameworks & Détection</h3>
+          <div class="chips">
+            <span>MITRE ATT&CK</span>
+            <span>Cyber Kill Chain</span>
+            <span>NIST</span>
+            <span>Sigma Rules</span>
+            <span>YARA</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Scripting & Automatisation</h3>
+          <div class="chips">
+            <span>Python</span>
+            <span>requests</span>
+            <span>pandas</span>
+            <span>hashlib</span>
+            <span>PowerShell</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Diagnostic & Forensique</h3>
+          <div class="chips">
+            <span>Nmap</span>
+            <span>Sysinternals</span>
+            <span>Velociraptor</span>
+            <span>osquery</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Gestion de crise</h3>
+          <div class="chips">
+            <span>PagerDuty</span>
+            <span>War Room</span>
+            <span>Matrice RACI</span>
+            <span>GLPI</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -68,95 +143,393 @@
       <p>Travaux réalisés pendant ma formation, orientés détection, investigation et réponse à incident.</p>
       <div class="projects-grid">
         <article class="card">
-          <h3>Fondamentaux SOC et posture d'analyste</h3>
-          <p>Prise en main des missions d'un SOC, des rôles L1/L2/L3 et des réflexes opérationnels en supervision sécurité.</p>
+          <h3>Démarrage de la formation Analyste SOC</h3>
+          <p>Définition de l'objectif professionnel, planification de la formation et mise en place de la collaboration avec le mentor.</p>
           <div class="project-tags">
-            <span>Supervision</span>
-            <span>Process SOC</span>
-            <span>Culture sécurité</span>
+            <span>Organisation</span>
+            <span>Planification</span>
+            <span>Collaboration</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Planning de formation personnalisé avec jalons et objectifs</li>
+                <li>Fiche de définition de l'objectif professionnel</li>
+                <li>Compte-rendu de la première session mentor</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>Slack</span><span>Trello</span><span>Google Meet</span><span>Notion</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Organisation personnelle · Communication avec le mentor · Gestion du temps · Curiosité</p>
+              <p class="level-badge">Niveau : Débutant – Découverte du domaine</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
-          <h3>Écosystème de détection et gestion d'incidents</h3>
-          <p>Cartographie des outils de sécurité, du cycle de traitement d'incident et des bonnes pratiques de cybersécurité en entreprise.</p>
+          <h3>Écosystème de détection et bonnes pratiques</h3>
+          <p>Cartographie de l'écosystème SOC, sensibilisation à la cybersécurité et visualisation de chemins d'attaque potentiels.</p>
           <div class="project-tags">
-            <span>Détection</span>
-            <span>Gestion d'incident</span>
-            <span>Gouvernance</span>
+            <span>MITRE ATT&CK</span>
+            <span>Cyber Kill Chain</span>
+            <span>NIST</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Support de sensibilisation à la cybersécurité</li>
+                <li>Cartographie de l'écosystème SOC (rôles, outils, processus)</li>
+                <li>Schéma de chemins d'attaque potentiels</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>MITRE ATT&CK</span><span>Cyber Kill Chain</span><span>NIST</span><span>draw.io</span><span>CERT-FR</span><span>ANSSI</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Pédagogie · Vulgarisation · Rédaction · Rigueur documentaire · Vision systémique</p>
+              <p class="level-badge">Niveau : Débutant – Notions acquises</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
           <h3>Collecte de logs et triage d'alertes</h3>
-          <p>Analyse de journaux techniques, corrélation d'événements et priorisation des alertes selon leur niveau de criticité.</p>
+          <p>Analyse de logs dans un contexte MSSP, qualification des alertes et traitement dans TheHive avec distinction faux positifs / incidents.</p>
           <div class="project-tags">
-            <span>Logs</span>
-            <span>Triage</span>
-            <span>SIEM</span>
+            <span>Elastic SIEM</span>
+            <span>TheHive</span>
+            <span>GLPI</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Rapport d'analyse de logs avec qualification des alertes</li>
+                <li>Tableau de classification des alertes (faux positif / vrai positif / incident)</li>
+                <li>Documentation du processus de traitement dans TheHive</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>Elastic SIEM</span><span>TheHive</span><span>GLPI</span><span>Jira Service Management</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Rigueur analytique · Sens du détail · Réactivité · Capacité à prioriser · Synthèse</p>
+              <p class="level-badge">Niveau : Intermédiaire débutant</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
           <h3>Automatisation Python pour le SOC</h3>
-          <p>Développement de scripts Python simples pour accélérer des tâches répétitives d'analyse, d'enrichissement et de reporting.</p>
+          <p>Développement de scripts Python pour le parsing de logs, l'enrichissement d'IOC et l'intégration dans un workflow de réponse à incident.</p>
           <div class="project-tags">
             <span>Python</span>
+            <span>API REST</span>
             <span>Automatisation</span>
-            <span>Reporting</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Scripts Python d'automatisation (parsing de logs, enrichissement d'IOC)</li>
+                <li>Documentation technique des scripts développés</li>
+                <li>Démonstration de l'intégration dans un workflow de réponse à incident</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>Python</span><span>requests</span><span>pandas</span><span>hashlib</span><span>json</span><span>argparse</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Logique algorithmique · Autonomie · Persévérance · Créativité · Optimisation</p>
+              <p class="level-badge">Niveau : Intermédiaire</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
-          <h3>Confinement initial des incidents</h3>
-          <p>Mise en oeuvre d'actions de containment pour limiter l'impact d'un incident et préserver les actifs critiques.</p>
+          <h3>Confinement d'incidents (SI bancaire)</h3>
+          <p>Mise en œuvre d'actions de containment sur un SI bancaire pour limiter la propagation d'un incident et préserver les actifs critiques.</p>
           <div class="project-tags">
-            <span>Containment</span>
-            <span>Réponse à incident</span>
-            <span>Priorisation</span>
+            <span>TheHive</span>
+            <span>EDR</span>
+            <span>Firewall</span>
+            <span>Active Directory</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Rapport de confinement d'incident sur un SI bancaire</li>
+                <li>Plan d'actions de containment avec chronologie des mesures</li>
+                <li>Fiche de procédure de confinement réutilisable</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>TheHive</span><span>EDR</span><span>Firewall</span><span>Active Directory</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Sang-froid · Décision sous pression · Respect des procédures · Responsabilité · Gestion de crise</p>
+              <p class="level-badge">Niveau : Intermédiaire</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
           <h3>Investigation d'incidents cybersécurité</h3>
-          <p>Conduite d'enquêtes techniques sur incidents, identification d'IoC et formalisation d'une chronologie d'attaque.</p>
+          <p>Conduite d'enquêtes techniques : analyse de captures réseau (PCAP), identification d'IoC et reconstitution de la chaîne d'attaque.</p>
           <div class="project-tags">
-            <span>Investigation</span>
-            <span>IoC</span>
-            <span>Analyse forensique</span>
+            <span>Wireshark</span>
+            <span>VirusTotal</span>
+            <span>MISP</span>
+            <span>OSINT</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Rapport d'investigation numérique (timeline, IOC, vecteur d'attaque)</li>
+                <li>Analyse de captures réseau (PCAP) avec conclusions</li>
+                <li>Fiche de synthèse pour les parties prenantes</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>Wireshark</span><span>tcpdump</span><span>NetworkMiner</span><span>VirusTotal</span><span>AbuseIPDB</span><span>MISP</span><span>Shodan</span><span>Maltego</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Esprit d'investigation · Rigueur méthodologique · Communication · Synthèse · Persévérance</p>
+              <p class="level-badge">Niveau : Intermédiaire confirmé</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
-          <h3>Traitement d'incident de bout en bout</h3>
-          <p>Gestion complète d'un scénario de sécurité, de la détection à la remédiation, avec restitution structurée des actions.</p>
+          <h3>Résolution d'incidents de bout en bout</h3>
+          <p>Gestion complète d'un incident (détection → remédiation) sur un SI complexe du secteur distribution, avec restitution aux équipes métiers.</p>
           <div class="project-tags">
-            <span>Remédiation</span>
-            <span>Documentation</span>
-            <span>Coordination</span>
+            <span>Nmap</span>
+            <span>Velociraptor</span>
+            <span>osquery</span>
+            <span>Sysinternals</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Rapport complet de résolution (détection → remédiation)</li>
+                <li>Présentation des solutions aux équipes métiers et sécurité</li>
+                <li>Fiche de retour d'expérience (REX) post-incident</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>Nmap</span><span>Sysinternals</span><span>Velociraptor</span><span>osquery</span><span>Confluence</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Communication orale · Vulgarisation technique · Leadership situationnel · Collaboration inter-équipes</p>
+              <p class="level-badge">Niveau : Intermédiaire confirmé</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
           <h3>Réduction des faux positifs SIEM</h3>
-          <p>Ajustement de règles et de seuils de détection pour améliorer la pertinence des alertes et réduire le bruit opérationnel.</p>
+          <p>Optimisation des règles de détection, réduction du bruit opérationnel et capitalisation dans la base de connaissances interne.</p>
           <div class="project-tags">
-            <span>Tuning SIEM</span>
-            <span>Faux positifs</span>
-            <span>Qualité alerte</span>
+            <span>Elastic SIEM</span>
+            <span>Sigma Rules</span>
+            <span>YARA</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Rapport d'optimisation des règles de détection</li>
+                <li>Tableau de bord de suivi des faux positifs (avant/après)</li>
+                <li>Documentation des règles ajustées</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>Elastic SIEM</span><span>Sigma Rules</span><span>YARA</span><span>Confluence</span><span>Notion</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Amélioration continue · Analyse critique · Force de proposition · Rigueur documentaire</p>
+              <p class="level-badge">Niveau : Avancé</p>
+            </div>
+          </details>
         </article>
+
         <article class="card">
-          <h3>Gestion de crise et décision en contexte critique</h3>
-          <p>Exercice de prise de décision sous pression, coordination d'acteurs et arbitrage des priorités pendant une situation de crise.</p>
+          <h3>Gestion de crise cybersécurité (secteur énergie)</h3>
+          <p>Exercice de gestion de crise en environnement critique : prise de décision sous pression, coordination en cellule de crise et présentation aux parties prenantes.</p>
           <div class="project-tags">
-            <span>Crise</span>
-            <span>Communication</span>
-            <span>Décision</span>
-          </div>
-        </article>
-        <article class="card">
-          <h3>Amélioration continue et automatisation SOC</h3>
-          <p>Optimisation des workflows de détection et de réponse via des playbooks et des automatisations orientées efficacité.</p>
-          <div class="project-tags">
-            <span>Playbooks</span>
+            <span>PagerDuty</span>
+            <span>CrowdStrike</span>
             <span>SOAR</span>
-            <span>Amélioration continue</span>
+            <span>War Room</span>
           </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Rapport de gestion de crise cybersécurité (secteur énergie)</li>
+                <li>Plan de mitigation et chronologie des actions de containment</li>
+                <li>Présentation de résolution au client et à la direction</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>PagerDuty</span><span>War Room</span><span>Matrice RACI</span><span>CrowdStrike</span><span>SentinelOne</span><span>SOAR</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Décision en urgence · Sang-froid · Leadership · Communication de crise · Sens éthique</p>
+              <p class="level-badge">Niveau : Avancé</p>
+            </div>
+          </details>
         </article>
+
+        <article class="card">
+          <h3>Automatisation avancée de la détection</h3>
+          <p>Déploiement d'analyzers dans TheHive/Cortex, workflows automatisés via N8N et dashboards Splunk pour la détection de connexions inhabituelles.</p>
+          <div class="project-tags">
+            <span>TheHive / Cortex</span>
+            <span>N8N</span>
+            <span>Splunk</span>
+          </div>
+          <details class="card-details">
+            <summary>Voir les détails</summary>
+            <div class="details-content">
+              <h4>📋 Livrables</h4>
+              <ul>
+                <li>Analyzers personnalisés déployés dans TheHive/Cortex</li>
+                <li>Workflows automatisés de traitement des alertes via N8N</li>
+                <li>Dashboards de surveillance développés dans Splunk</li>
+                <li>Documentation technique des solutions déployées</li>
+              </ul>
+              <h4>🛠️ Outils</h4>
+              <div class="chips"><span>TheHive</span><span>Cortex</span><span>N8N</span><span>Splunk</span></div>
+              <h4>🤝 Soft Skills</h4>
+              <p>Vision globale · Créativité · Rigueur · Autonomie · Innovation</p>
+              <p class="level-badge">Niveau : Expert</p>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="parcours" class="section container reveal">
+      <h2>Parcours de formation</h2>
+      <p>Vue interactive de ma progression à travers les 10 projets de formation — cliquez sur les nœuds pour explorer.</p>
+      <div class="mindmap-container">
+        <div class="markmap">
+          <script type="text/template">
+---
+markmap:
+  colorFreezeLevel: 2
+  maxWidth: 250
+  initialExpandLevel: 1
+---
+# Formation Analyste SOC
+
+## P1 – Démarrage
+### Outils
+- Slack
+- Trello
+- Notion
+### Compétences
+- Organisation
+- Planification
+- IA comme outil d'apprentissage
+
+## P2 – Écosystème SOC
+### Frameworks
+- MITRE ATT&CK
+- Cyber Kill Chain
+- NIST
+### Outils
+- draw.io
+- CERT-FR
+- ANSSI
+
+## P3 – Logs & Alertes
+### SIEM
+- Elastic
+### SIRP
+- TheHive
+### Ticketing
+- GLPI
+- Jira
+
+## P4 – Python SOC
+### Bibliothèques
+- requests
+- pandas
+- hashlib
+- json
+- argparse
+### Compétences
+- Parsing de logs
+- Enrichissement IOC
+- API REST
+
+## P5 – Containment
+### Outils
+- TheHive
+- EDR
+- Firewall
+- Active Directory
+### Contexte
+- SI bancaire
+- Confinement de propagation
+
+## P6 – Investigation
+### Analyse réseau
+- Wireshark
+- tcpdump
+- NetworkMiner
+### Threat Intel
+- VirusTotal
+- AbuseIPDB
+- MISP
+- Shodan
+### OSINT
+- Maltego
+- theHarvester
+
+## P7 – Résolution bout en bout
+### Diagnostic
+- Nmap
+- Sysinternals
+- Velociraptor
+- osquery
+### Reporting
+- PowerPoint
+- Confluence
+- Markdown
+
+## P8 – Faux positifs
+### Détection
+- Elastic SIEM
+- Sigma Rules
+- YARA
+### Capitalisation
+- Confluence
+- Notion
+- Wiki GitLab
+
+## P9 – Gestion de crise
+### Outils
+- PagerDuty
+- War Room
+- Matrice RACI
+### EDR
+- CrowdStrike
+- SentinelOne
+### Contexte
+- Secteur énergie
+- SOAR
+
+## P10 – Automatisation avancée
+### Analyzers
+- TheHive / Cortex
+### Workflows
+- N8N
+### Dashboards
+- Splunk
+          </script>
+        </div>
       </div>
     </section>
 
