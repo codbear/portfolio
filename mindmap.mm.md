@@ -7,9 +7,7 @@ title: Formation Analyste SOC
 ## Projet 1 : Démarrez votre formation d'Analyste Cybersécurité SOC
 
 ### 📋 Livrable
-- Planning de formation personnalisé avec jalons et objectifs
-- Fiche de définition de l'objectif professionnel
-- Compte-rendu de la première session mentor
+- https://drive.google.com/file/d/1HiuKucGslh6x8IN6AIFYPptk2SRTdEOY/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
@@ -18,7 +16,7 @@ title: Formation Analyste SOC
   - Organisation et planification de la formation
   - Choix d'outils de collaboration
 - **Outils maîtrisés**
-  - Outils de collaboration mentor/étudiant : Slack, Trello, Google Meet, Notion
+  - Outils de collaboration mentor/étudiant : Google Meet, Notion
 - **Niveau**
   - Débutant – Découverte du domaine
 - **Axes d'amélioration**
@@ -42,9 +40,7 @@ title: Formation Analyste SOC
 ## Projet 2 : Découvrez l'écosystème de détection et de traitement des incidents et les bonnes pratiques de cybersécurité
 
 ### 📋 Livrable
-- Support de sensibilisation à la cybersécurité (bonnes pratiques utilisateurs)
-- Cartographie de l'écosystème SOC (rôles, outils, processus)
-- Schéma de chemins d'attaque potentiels
+- https://drive.google.com/file/d/1hR_i_LMm11YacR5HeTVrykQ1fNdMPxfV/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
@@ -56,7 +52,7 @@ title: Formation Analyste SOC
   - Bonnes pratiques de cybersécurité
 - **Outils maîtrisés**
   - Frameworks : MITRE ATT&CK, Cyber Kill Chain, NIST
-  - Outils de cartographie : draw.io, Lucidchart
+  - Outils de cartographie : Mermaid
   - Outils de veille : CERT-FR, CVE, ANSSI
 - **Niveau**
   - Débutant – Notions acquises
@@ -82,13 +78,10 @@ title: Formation Analyste SOC
 ## Projet 3 : Collectez, analysez vos premiers logs et classez les alertes
 
 ### 📋 Livrable
-- Rapport d'analyse de logs avec qualification des alertes
-- Tableau de classification des alertes (faux positif / vrai positif / incident potentiel)
-- Documentation du processus de traitement dans TheHive
+- https://drive.google.com/file/d/189K10HfqSc2yuJykjUod9ar6YjvDyBd8/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
-  - Compréhension du modèle MSSP et de son fonctionnement
   - Collecte et analyse de logs
   - Processus de traitement et qualification des alertes
   - Distinction faux positif / incident potentiel
@@ -96,7 +89,6 @@ title: Formation Analyste SOC
 - **Outils maîtrisés**
   - SIEM : Elastic (analyse de logs)
   - SIRP : The Hive (gestion des alertes)
-  - Outils de gestion de tickets : GLPI, Jira Service Management
 - **Niveau**
   - Intermédiaire débutant – Premières manipulations opérationnelles
 - **Axes d'amélioration**
@@ -121,9 +113,7 @@ title: Formation Analyste SOC
 ## Projet 4 : Rédigez vos premiers scripts en Python
 
 ### 📋 Livrable
-- Scripts Python d'automatisation de tâches SOC (parsing de logs, enrichissement d'IOC)
-- Documentation technique des scripts développés
-- Démonstration de l'intégration des scripts dans un workflow de réponse à incident
+- https://drive.google.com/file/d/1yii5BsjgL53t22XDgyek2ZNlqiwB86E_/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
@@ -133,7 +123,7 @@ title: Formation Analyste SOC
   - Gain de temps et de précision dans la gestion des incidents
 - **Outils maîtrisés**
   - Python : Niveau intermédiaire (scripting orienté sécurité)
-  - Bibliothèques Python utilisées : requests, json, hashlib, re, socket, ipaddress, pandas, argparse
+  - Bibliothèques Python utilisées : requests, json, hashlib, re, socket, ipaddress, argparse
 - **Niveau**
   - Intermédiaire – Capacité à écrire des scripts fonctionnels
 - **Axes d'amélioration**
@@ -159,14 +149,11 @@ title: Formation Analyste SOC
 ## Projet 5 : Contenez vos premiers incidents
 
 ### 📋 Livrable
-- Rapport de confinement d'incident sur un SI bancaire
-- Plan d'actions de containment avec chronologie des mesures appliquées
-- Fiche de procédure de confinement réutilisable
+- https://drive.google.com/file/d/1feLq-Rpln8BQYKENj4JT8txZArDOSLqv/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
   - Identification des actions de confinement d'un incident
-  - Containment d'une propagation d'incident sur un SI bancaire
   - Résolution d'incidents en respectant les procédures SOC
   - Analyse des observables collectés pour guider la réponse
   - Application des procédures internes de gestion d'incident
@@ -199,21 +186,18 @@ title: Formation Analyste SOC
 ## Projet 6 : Enquêtez sur vos premiers incidents de cybersécurité
 
 ### 📋 Livrable
-- Rapport d'investigation numérique complet (timeline, IOC, vecteur d'attaque)
-- Analyse de captures réseau (PCAP) avec conclusions
-- Fiche de synthèse de l'incident pour les parties prenantes
+- https://drive.google.com/file/d/1PSuVKk7arIDrGZFkU-q0e5snyumC0a5V/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
-  - Cadrage d'une investigation sur une infrastructure SI ou application
+  - Cadrage d'une investigation sur une infrastructure SI
   - Analyse de données et de traces réseaux d'incidents
   - Qualification d'alertes avancées en faux positif ou incident potentiel
   - Interaction avec les parties prenantes lors d'une investigation
   - Identification des sources d'attaque
 - **Outils maîtrisés**
-  - Outils d'analyse de traces réseau : Wireshark, tcpdump, NetworkMiner
-  - Outils d'investigation : VirusTotal, AbuseIPDB, MISP, Shodan, URLhaus
-  - OSINT : Maltego, theHarvester
+  - Outils d'analyse de traces réseau : Wireshark
+  - Outils d'investigation : VirusTotal, AbuseIPDB
 - **Niveau**
   - Intermédiaire confirmé – Capacité à mener une investigation guidée
 - **Axes d'amélioration**
@@ -238,20 +222,17 @@ title: Formation Analyste SOC
 ## Projet 7 : Résolvez les incidents de sécurité de bout en bout
 
 ### 📋 Livrable
-- Rapport complet de résolution d'incident de bout en bout (détection → remédiation)
-- Présentation des solutions appliquées aux équipes métiers et sécurité
-- Fiche de retour d'expérience (REX) post-incident
+- https://drive.google.com/file/d/1QDDTYISQPNOe0j0fi6o7vecg_63Aux4b/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
   - Gestion complète d'un incident de niveau intermédiaire
-  - Diagnostic et remédiation sur un SI complexe (secteur distribution)
+  - Diagnostic et remédiation sur un SI complexe
   - Application rigoureuse des procédures SOC
   - Présentation des solutions appliquées aux équipes métiers et sécurité
   - Communication en situation critique
 - **Outils maîtrisés**
-  - Outils de diagnostic et remédiation : Nmap, Sysinternals, Velociraptor, osquery
-  - Outils de présentation et reporting : PowerPoint, Confluence, Markdown
+  - Outils de présentation et reporting : PowerPoint, Markdown
 - **Niveau**
   - Intermédiaire confirmé – Gestion autonome d'incidents de niveau 2
 - **Axes d'amélioration**
@@ -276,9 +257,7 @@ title: Formation Analyste SOC
 ## Projet 8 : Limitez les faux positifs
 
 ### 📋 Livrable
-- Rapport d'optimisation des règles de détection SIEM
-- Tableau de bord de suivi des faux positifs (avant/après optimisation)
-- Documentation des règles ajustées et capitalisation dans la base de connaissances
+- https://drive.google.com/file/d/11qBllpdrE0CmIxnxoYJEqpqwRYZJ4mx3/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
@@ -289,7 +268,7 @@ title: Formation Analyste SOC
   - Gestion et enrichissement de la base de connaissances interne
 - **Outils maîtrisés**
   - Outils de tuning des règles SIEM : Elastic SIEM (règles de détection), Sigma Rules, YARA
-  - Base de connaissances / Wiki interne : Confluence, Notion, Wiki GitLab
+  - Base de connaissances / Wiki interne : Notion
 - **Niveau**
   - Avancé – Capacité d'analyse critique et d'optimisation proactive
 - **Axes d'amélioration**
@@ -314,9 +293,7 @@ title: Formation Analyste SOC
 ## Projet 9 : Appuierez-vous sur le bouton rouge ?
 
 ### 📋 Livrable
-- Rapport de gestion de crise cybersécurité (secteur énergie)
-- Plan de mitigation et chronologie des actions de containment
-- Présentation de résolution d'incident au client et à la direction
+- https://drive.google.com/file/d/1IwhoRfHNR2lZCbI7bG7FmPtYzY9Xdn3h/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
@@ -326,8 +303,8 @@ title: Formation Analyste SOC
   - Containment d'une propagation rapide d'attaque
   - Présentation de résolutions d'incidents complexes aux clients, équipes métiers et sécurité
 - **Outils maîtrisés**
-  - Outils de gestion de crise : PagerDuty, cellule de crise (war room), matrice RACI
-  - Outils de mitigation et de containment : EDR (CrowdStrike, SentinelOne), Firewall (blocage IP/domaines), SOAR, segmentation réseau
+  - Outils de gestion de crise : cellule de crise (war room)
+  - Outils de mitigation et de containment : EDR, Firewall (blocage IP/domaines), SOAR
 - **Niveau**
   - Avancé – Gestion de crise en environnement critique
 - **Axes d'amélioration**
@@ -352,10 +329,7 @@ title: Formation Analyste SOC
 ## Projet 10 : Améliorez et automatisez la détection et le traitement des alertes
 
 ### 📋 Livrable
-- Analyzers personnalisés déployés dans TheHive/Cortex
-- Workflows automatisés de traitement des alertes via N8N
-- Dashboards de surveillance développés dans Splunk
-- Documentation technique des solutions déployées
+- https://drive.google.com/file/d/13N33VMiL_FAy1sEK6efbQTFPOQJIDZ5t/view?usp=drive_link
 
 ### 🛠️ Compétences & Outils
 - **Compétences acquises**
@@ -386,3 +360,49 @@ title: Formation Analyste SOC
 - Rigueur dans le déploiement d'outils critiques
 - Autonomie et expertise technique avancée
 - Capacité à innover dans un environnement à haute sensibilité
+
+---
+
+## Projet 11 : Développez un scanner de malwares modulaire
+
+### 📋 Livrable
+- https://github.com/codbear/malware-scanner
+
+### 🛠️ Compétences & Outils
+- **Compétences acquises**
+  - Conception et développement d'un outil CLI modulaire de détection de malwares
+  - Intégration multi-moteurs : YARA, VirusTotal, capa, oletools, Hybrid Analysis
+  - Mise en place d'un système de scoring composite (0–100) combinant plusieurs signaux
+  - Détection de type de fichier par magic bytes (et non par extension)
+  - Gestion de la parallélisation (workers) pour le scan de répertoires
+  - Génération de rapports interactifs HTML et export JSON
+  - Gestion de règles communautaires (téléchargement/mise à jour depuis GitHub)
+  - Tests automatisés avec pytest (~160 tests)
+- **Outils maîtrisés**
+  - Python 3.11+ : architecture modulaire, argparse, dataclasses
+  - YARA : écriture et compilation de règles de détection
+  - VirusTotal API v3 : enrichissement par hash SHA-256
+  - Mandiant capa : extraction de capacités sur binaires PE/ELF
+  - oletools (olevba) : analyse de macros VBA dans documents Office
+  - Hybrid Analysis (Falcon Sandbox) : soumission et analyse dynamique
+  - pytest : suite de tests unitaires et d'intégration
+- **Niveau**
+  - Expert – Conception et développement d'un outil de sécurité complet
+- **Axes d'amélioration**
+  - Intégration de techniques de Machine Learning pour la détection d'anomalies
+  - Ajout de moteurs d'analyse supplémentaires (analyse mémoire, sandboxing local)
+  - Packaging et distribution (PyPI, Docker)
+- **Difficultés rencontrées**
+  - Architecture modulaire permettant l'ajout de nouveaux moteurs d'analyse
+  - Gestion du rate limiting des API externes (VirusTotal free tier)
+  - Équilibrage du scoring composite entre les différents signaux de détection
+- **Représentation du métier à ce stade**
+  - L'analyste SOC comme développeur d'outils de sécurité, capable de créer ses propres solutions de détection
+  - Maîtrise complète de la chaîne d'analyse : du scan statique à l'enrichissement dynamique, en passant par le scoring et le reporting
+
+### 🤝 Soft Skills
+- Architecture logicielle et conception modulaire
+- Rigueur dans les tests et la qualité du code
+- Documentation technique exhaustive
+- Autonomie complète sur un projet de bout en bout
+- Capacité à intégrer des technologies tierces de manière cohérente
